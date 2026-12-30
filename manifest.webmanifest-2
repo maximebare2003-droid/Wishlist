@@ -1,0 +1,1 @@
+{"name": "Wishlist", "short_name": "Wishlist", "start_url": "./", "display": "standalone", "background_color": "#fdfaf3", "theme_color": "#fdfaf3", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
